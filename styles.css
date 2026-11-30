@@ -263,3 +263,70 @@ body {
     grid-template-columns: 1fr;
   }
 }
+
+/* Supporting Pages */
+.page-banner {
+  background: linear-gradient(to right, #005035, #151414);
+  color: white;
+  padding: 60px 35px;
+}
+
+.page-banner h1 {
+  font-size: 56px;
+  font-style: italic;
+  margin-bottom: 15px;
+}
+
+.page-content {
+  max-width: 1200px;
+  margin: auto;
+  padding: 50px 35px;
+  min-height: 400px;
+}
+
+.page-content h2 {
+  color: var(--green);
+  margin-bottom: 15px;
+}
+
+.page-content p {
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.page-content a {
+  color: var(--green);
+  font-weight: bold;
+}
+
+/* Combined Search Bar */
+.search-container {
+  display: flex;
+  align-items: center;
+  background: white;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.search-container select {
+  background: #eeeeee;
+  border: none;
+  padding: 10px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.search-container input {
+  border: none;
+  padding: 10px;
+  width: 150px;
+  font-size: 14px;
+  outline-offset: -2px;
+}
+
+.utility .search-container button {
+  border-radius: 0;
+  width: 40px;
+  height: 38px;
+  font-size: 16px;
+}
